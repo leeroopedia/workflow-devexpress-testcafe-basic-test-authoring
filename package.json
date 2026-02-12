@@ -1,0 +1,29 @@
+{
+  "name": "workflow-devexpress-testcafe-basic-test-authoring",
+  "version": "1.0.0",
+  "description": "Step-by-step guide and examples for authoring end-to-end browser tests with DevExpress TestCafe",
+  "scripts": {
+    "test": "testcafe chrome tests/",
+    "test:headless": "testcafe chrome:headless tests/",
+    "test:firefox": "testcafe firefox tests/",
+    "test:step1": "testcafe chrome:headless tests/01-fixture-basics/",
+    "test:step2": "testcafe chrome:headless tests/02-selectors/",
+    "test:step3": "testcafe chrome:headless tests/03-actions/",
+    "test:step4": "testcafe chrome:headless tests/04-assertions/",
+    "test:step5": "testcafe chrome:headless tests/05-page-object-model/",
+    "test:all:headless": "testcafe chrome:headless tests/",
+    "verify": "node scripts/verify-setup.js"
+  },
+  "keywords": [
+    "testcafe",
+    "e2e",
+    "testing",
+    "browser-testing",
+    "automation",
+    "devexpress"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "testcafe": "^3.0.0"
+  }
+}

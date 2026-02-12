@@ -1,0 +1,6 @@
+node_modules/
+screenshots/
+videos/
+.testcaferc.json
+*.log
+.DS_Store
